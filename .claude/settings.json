@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "PostToolCall": [
+      {
+        "matcher": "Write|Edit",
+        "command": "/Users/danielscher/Claude/pilot-buddy/.claude/scripts/auto-push.sh"
+      }
+    ]
+  }
+}
